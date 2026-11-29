@@ -25,7 +25,7 @@
         "source": "git-subdir",
         "url": "https://github.com/rocky2431/agent-delegate-skill.git",
         "ref": "main",
-        "sha": "23a9f56fecd4f74cde3755582e73b6c6776e1d47",
+        "sha": "5bb4803de90c75b09592206b402cc0a8f4b33f4c",
         "path": "plugins/agent-delegation"
       },
       "policy": {
