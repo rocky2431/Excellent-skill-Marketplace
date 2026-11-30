@@ -40,7 +40,7 @@
         "source": "git-subdir",
         "url": "https://github.com/rocky2431/plan-with-flie-skill.git",
         "ref": "main",
-        "sha": "dedb9a32872b0234cb22ad4dd6213675c01ca648",
+        "sha": "7f3f1270425b9450d0cdab5fa6d42090b65bc59e",
         "path": "plugins/task-state-with-files"
       },
       "policy": {
