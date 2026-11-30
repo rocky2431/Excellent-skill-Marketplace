@@ -10,7 +10,7 @@
         "source": "git-subdir",
         "url": "https://github.com/rocky2431/ultra-goal-skill.git",
         "ref": "main",
-        "sha": "1cf4dc977ee28f796612de5bc7772e927ad83232",
+        "sha": "265346b80aa219aa41a8ce79f09c6fd3d695a407",
         "path": "plugins/ultra-goal"
       },
       "policy": {
