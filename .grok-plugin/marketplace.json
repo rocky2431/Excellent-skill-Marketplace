@@ -67,12 +67,12 @@
     {
       "name": "building-rules",
       "description": "Deliver complete engineering outcomes with proportionate investigation, implementation, verification and records.",
-      "version": "0.3.1",
+      "version": "0.4.0",
       "source": {
         "source": "git-subdir",
         "url": "https://github.com/rocky2431/building-rule-skill.git",
         "ref": "main",
-        "sha": "4457c37d1d5456f636aadbee6a9bdecab83e6e73",
+        "sha": "ce2059d965a7426213408b73c5b743c9ed2fd3db",
         "path": "plugins/building-rules"
       }
     },
